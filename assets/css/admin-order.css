@@ -1,0 +1,26 @@
+/* Order screen: the "InPost" box in the sidebar. */
+#wtyczkownia-inpost,#wtyczkownia-inpost .inside,#wtyczkownia-inpost .postbox-header{overflow:visible}
+#wtyczkownia-inpost{position:relative;z-index:20}
+#wtyczkownia-inpost .inside{margin:0;padding:0}
+#wtyczkownia-inpost .wtyczk-pl-combo-list{z-index:100000}
+.wtyczk-pl-admin>*{padding:12px}
+.wtyczk-pl-admin>*+*{border-top:1px solid #f0f0f1}
+.wtyczk-pl-admin-method{display:flex;align-items:center;gap:10px}
+.wtyczk-pl-admin-method strong{display:block;font-size:13px;color:#111}
+.wtyczk-pl-admin-method span{display:block;font-size:12px;color:#6b6b6b}
+.wtyczk-pl-admin-icon{position:relative;flex:none;width:32px;height:32px;border-radius:8px;background:#111}
+.wtyczk-pl-admin-icon::after{content:"";position:absolute;inset:7px;background:var(--wtyczk-accent,#ff5a00);-webkit-mask:var(--wtyczk-icon) center/contain no-repeat;mask:var(--wtyczk-icon) center/contain no-repeat}
+.wtyczk-pl-admin-icon.is-courier::after{inset:6px;-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='8' y='5' width='14' height='14' rx='2'/%3E%3Cpath d='M2 9h4M1 12h5M3 15h3' stroke='%23000' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='8' y='5' width='14' height='14' rx='2'/%3E%3Cpath d='M2 9h4M1 12h5M3 15h3' stroke='%23000' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")}
+.wtyczk-pl-admin-point{border-left:3px solid var(--wtyczk-accent,#ff5a00)}
+.wtyczk-pl-admin-code{font-size:15px;font-weight:700;letter-spacing:.03em;color:#111;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.wtyczk-pl-admin-tag{font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;background:#111;color:#fff;padding:2px 6px;border-radius:4px}
+.wtyczk-pl-admin-addr{margin-top:4px;color:#111;line-height:1.5}
+.wtyczk-pl-admin-meta{margin-top:2px;color:#6b6b6b;font-size:12px}
+.wtyczk-pl-admin-missing{color:#c62828;font-weight:600}
+.wtyczk-pl-admin .wtyczk-pl-showmap{margin-top:6px}
+.wtyczk-pl-admin-edit{display:flex;flex-direction:column;gap:8px}
+.wtyczk-pl-admin-label{font-size:12px;color:#6b6b6b}
+.wtyczk-pl-admin-edit .wtyczk-pl-combo-input{height:34px;font-size:13px;border-width:1px}
+.wtyczk-pl-admin-edit .button{width:100%;justify-content:center;text-align:center}
+.wtyczk-pl-admin-pending{margin:0;padding:6px 10px;background:var(--wtyczk-accent-soft,#fff1e8);border-radius:6px;font-weight:600}
+.wtyczk-pl-admin-section-title{margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#6b6b6b}

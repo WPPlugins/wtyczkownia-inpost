@@ -1,0 +1,474 @@
+# Wtyczkownia - Shipping for InPost
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Wtyczkownia - Shipping for InPost package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Wtyczkownia - Shipping for InPost 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-22 09:52+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-assets.php:117
+msgid "Choose a parcel locker"
+msgstr ""
+
+#: includes/class-assets.php:118 includes/class-checkout-classic.php:103
+msgid "Choose parcel locker"
+msgstr ""
+
+#: includes/class-assets.php:119 includes/class-checkout-classic.php:103
+#: includes/class-order-display.php:133
+msgid "Choose on map"
+msgstr ""
+
+#: includes/class-assets.php:120 includes/class-checkout-classic.php:100
+msgid "or"
+msgstr ""
+
+#: includes/class-assets.php:121
+msgid "Parcel locker location"
+msgstr ""
+
+#: includes/class-assets.php:122 includes/class-checkout-classic.php:92
+msgid "Change"
+msgstr ""
+
+#: includes/class-assets.php:123 includes/class-checkout-classic.php:106
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-assets.php:124
+msgid "Select"
+msgstr ""
+
+#: includes/class-assets.php:125
+msgid "Selected parcel locker"
+msgstr ""
+
+#: includes/class-assets.php:126
+msgid "Close"
+msgstr ""
+
+#: includes/class-assets.php:127
+msgid "City, postcode, street or locker code"
+msgstr ""
+
+#: includes/class-assets.php:128
+msgid "Search"
+msgstr ""
+
+#: includes/class-assets.php:129
+msgid "Use my location"
+msgstr ""
+
+#: includes/class-assets.php:130
+msgid "Loading parcel lockers…"
+msgstr ""
+
+#: includes/class-assets.php:131
+msgid "No parcel lockers found here. Try another address or move the map."
+msgstr ""
+
+#: includes/class-assets.php:132
+msgid ""
+"Enter your address or use your location to see the nearest parcel lockers."
+msgstr ""
+
+#: includes/class-assets.php:133
+msgid "Zoom in to see parcel lockers."
+msgstr ""
+
+#: includes/class-assets.php:134 includes/class-points-api.php:192
+msgid "Parcel lockers could not be loaded. Please try again in a moment."
+msgstr ""
+
+#: includes/class-assets.php:135
+msgid "Could not get your location."
+msgstr ""
+
+#: includes/class-assets.php:136
+msgid "The parcel locker could not be saved. Please try again."
+msgstr ""
+
+#: includes/class-assets.php:137 includes/class-order-display.php:119
+msgid "Parcel locker"
+msgstr ""
+
+#: includes/class-assets.php:138 includes/class-order-display.php:119
+msgid "PaczkoPunkt"
+msgstr ""
+
+#: includes/class-assets.php:140
+msgid "List"
+msgstr ""
+
+#: includes/class-assets.php:141 includes/class-settings.php:78
+msgid "Map"
+msgstr ""
+
+#: includes/class-checkout-classic.php:123
+msgid "Invalid parcel locker."
+msgstr ""
+
+#: includes/class-cod.php:177
+msgid ""
+"Cash on delivery is not available for the selected InPost shipping method. "
+"Please choose another shipping or payment method."
+msgstr ""
+
+#: includes/class-order-display.php:110
+msgid "Pick-up at a parcel locker"
+msgstr ""
+
+#: includes/class-order-display.php:110
+msgid "Delivery to the shipping address"
+msgstr ""
+
+#: includes/class-order-display.php:127
+msgid "No parcel locker selected."
+msgstr ""
+
+#: includes/class-order-display.php:131
+msgid "Change parcel locker"
+msgstr ""
+
+#. translators: %s: parcel locker code
+#: includes/class-order-display.php:180
+#, php-format
+msgid "Parcel locker changed to %s."
+msgstr ""
+
+#: includes/class-order-display.php:197
+msgid "Show on map"
+msgstr ""
+
+#. translators: %s: parcel locker code and address
+#: includes/class-order-display.php:223
+#, php-format
+msgid "New parcel locker: %s. Click \"Update\" to save the order."
+msgstr ""
+
+#: includes/class-order-display.php:243 includes/class-order-display.php:299
+msgid "InPost parcel locker"
+msgstr ""
+
+#: includes/class-plugin.php:112
+msgid "Settings"
+msgstr ""
+
+#: includes/class-plugin.php:115
+msgid "Get PRO"
+msgstr ""
+
+#: includes/class-plugin.php:124
+msgid ""
+"Wtyczkownia - Shipping for InPost requires WooCommerce to be installed and "
+"active."
+msgstr ""
+
+#: includes/class-plugin.php:372
+msgid "Please choose an InPost parcel locker for delivery."
+msgstr ""
+
+#: includes/class-points-api.php:88
+msgid "Too many searches in a short time. Please wait a moment and try again."
+msgstr ""
+
+#: includes/class-settings.php:48
+msgid "InPost Shipping"
+msgstr ""
+
+#: includes/class-settings.php:69
+msgid "Parcel locker map"
+msgstr ""
+
+#. translators: %s: link to shipping zones
+#: includes/class-settings.php:72
+#, php-format
+msgid ""
+"Add the \"InPost Parcel Locker\" method to a shipping zone in %s to set "
+"prices, free shipping threshold and weight limit."
+msgstr ""
+
+#: includes/class-settings.php:73 includes/class-settings.php:298
+msgid "Shipping zones"
+msgstr ""
+
+#: includes/class-settings.php:82
+msgid "Built-in map - works without any InPost account or token"
+msgstr ""
+
+#: includes/class-settings.php:83
+msgid "Official InPost Geowidget - requires a Geowidget token"
+msgstr ""
+
+#: includes/class-settings.php:85
+msgid ""
+"The built-in map uses public InPost point data and OpenStreetMap. If no "
+"token is entered, the built-in map is always used."
+msgstr ""
+
+#: includes/class-settings.php:89
+msgid "Geowidget token"
+msgstr ""
+
+#. translators: %s: Manager Paczek URL
+#: includes/class-settings.php:96
+#, php-format
+msgid ""
+"Public token from %s → My account → API → Geowidget → Generate. Add your "
+"shop domain when generating it."
+msgstr ""
+
+#: includes/class-settings.php:102
+msgid "Geowidget environment"
+msgstr ""
+
+#: includes/class-settings.php:106
+msgid "Production"
+msgstr ""
+
+#: includes/class-settings.php:107
+msgid "Sandbox (test token)"
+msgstr ""
+
+#: includes/class-settings.php:112
+msgid "Points shown"
+msgstr ""
+
+#: includes/class-settings.php:116
+msgid "Parcel lockers and PaczkoPunkty (pick-up points)"
+msgstr ""
+
+#: includes/class-settings.php:117
+msgid "Parcel lockers only"
+msgstr ""
+
+#: includes/class-settings.php:127 includes/class-settings.php:172
+#: includes/class-shipping-method.php:128
+msgid "Cash on delivery"
+msgstr ""
+
+#: includes/class-settings.php:128
+msgid ""
+"When the customer chooses one of these payment methods, InPost shipping "
+"methods with the \"Cash on delivery\" option turned off are hidden."
+msgstr ""
+
+#: includes/class-settings.php:132
+msgid "Cash on delivery payment methods"
+msgstr ""
+
+#: includes/class-settings.php:182
+msgid "Create and print InPost labels from the order screen"
+msgstr ""
+
+#: includes/class-settings.php:183
+msgid "Bulk label printing"
+msgstr ""
+
+#: includes/class-settings.php:184
+msgid "Tracking number sent to the customer automatically"
+msgstr ""
+
+#: includes/class-settings.php:185
+msgid "Automatic order status changes"
+msgstr ""
+
+#: includes/class-settings.php:186
+msgid "Cash on delivery, Paczka w Weekend, courier pickup"
+msgstr ""
+
+#: includes/class-settings.php:192
+msgid "Ship faster with PRO"
+msgstr ""
+
+#: includes/class-settings.php:199
+msgid "See PRO"
+msgstr ""
+
+#: includes/class-settings.php:226
+msgid "Map and checkout"
+msgstr ""
+
+#. translators: %s: version
+#: includes/class-settings.php:271
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: includes/class-settings.php:293
+msgid "Free"
+msgstr ""
+
+#: includes/class-settings.php:297
+msgid "Plugin links"
+msgstr ""
+
+#: includes/class-settings.php:299
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-settings.php:300
+msgid "Help"
+msgstr ""
+
+#: includes/class-settings.php:304
+msgid "Settings sections"
+msgstr ""
+
+#: includes/class-settings.php:331
+msgid "Open settings"
+msgstr ""
+
+#: includes/class-settings.php:334
+msgid ""
+"Shipping for InPost: the Geowidget map is selected but no token is entered, "
+"so the built-in map is used."
+msgstr ""
+
+#: includes/class-settings.php:338
+msgid ""
+"Shipping for InPost: InPost refused access to public point data. Enter a "
+"Geowidget token and switch to the official Geowidget map so customers can "
+"still choose a parcel locker."
+msgstr ""
+
+#: includes/class-shipping-method.php:77
+msgid "Title"
+msgstr ""
+
+#: includes/class-shipping-method.php:79
+msgid "Name shown to the customer at checkout."
+msgstr ""
+
+#: includes/class-shipping-method.php:84
+msgid "Tax status"
+msgstr ""
+
+#: includes/class-shipping-method.php:89
+msgid "Taxable"
+msgstr ""
+
+#: includes/class-shipping-method.php:90
+msgctxt "Tax status"
+msgid "None"
+msgstr ""
+
+#: includes/class-shipping-method.php:94
+msgid "Cost"
+msgstr ""
+
+#: includes/class-shipping-method.php:97
+msgid "Flat shipping cost."
+msgstr ""
+
+#: includes/class-shipping-method.php:103
+msgid "Free shipping from"
+msgstr ""
+
+#: includes/class-shipping-method.php:105
+msgid "disabled"
+msgstr ""
+
+#: includes/class-shipping-method.php:106
+msgid ""
+"Order value (after discounts) from which this method is free. Leave empty to "
+"disable."
+msgstr ""
+
+#: includes/class-shipping-method.php:112
+msgid "Free shipping coupons"
+msgstr ""
+
+#: includes/class-shipping-method.php:114
+msgid ""
+"Make this method free when a coupon with \"Allow free shipping\" is applied"
+msgstr ""
+
+#. translators: %s: weight unit
+#: includes/class-shipping-method.php:119
+#, php-format
+msgid "Maximum weight (%s)"
+msgstr ""
+
+#: includes/class-shipping-method.php:121
+msgid "no limit"
+msgstr ""
+
+#: includes/class-shipping-method.php:130
+msgid "Allow cash on delivery with this method"
+msgstr ""
+
+#: includes/class-shipping-method.php:131
+msgid ""
+"Untick if you do not send this method with cash on delivery. The method is "
+"then hidden when the customer chooses a cash on delivery payment."
+msgstr ""
+
+#: includes/class-shipping-method.php:266
+msgid "InPost Parcel Locker"
+msgstr ""
+
+#: includes/class-shipping-method.php:267
+msgid ""
+"Delivery to an InPost parcel locker (Paczkomat) chosen by the customer on a "
+"map."
+msgstr ""
+
+#: includes/class-shipping-method.php:269
+msgid ""
+"Hide this method when the cart is heavier. InPost parcel lockers accept up "
+"to 25 kg."
+msgstr ""
+
+#: includes/class-shipping-method.php:281
+msgid "How the customer chooses"
+msgstr ""
+
+#: includes/class-shipping-method.php:286
+msgid "Search field with list + map"
+msgstr ""
+
+#: includes/class-shipping-method.php:287
+msgid "Map only"
+msgstr ""
+
+#: includes/class-shipping-method.php:288
+msgid "Search field with list only"
+msgstr ""
+
+#: includes/class-shipping-method.php:290
+msgid ""
+"Search field: the customer types a city, postcode or locker code and picks "
+"from a drop-down list."
+msgstr ""
+
+#: includes/class-shipping-method.php:319
+msgid "InPost Courier"
+msgstr ""
+
+#: includes/class-shipping-method.php:320
+msgid "Delivery by InPost courier to the customer's address."
+msgstr ""
+
+#: includes/class-shipping-method.php:321
+msgid "Hide this method when the cart is heavier. Leave empty for no limit."
+msgstr ""
+
+#. Plugin Name of the plugin
+msgid "Wtyczkownia - Shipping for InPost"
+msgstr ""
+
+#. Description of the plugin
+msgid "InPost shipping for WooCommerce: parcel locker (Paczkomat) picker and InPost courier. Works with block and classic cart & checkout. Official InPost Geowidget (with token) or built-in map (no token needed)."
+msgstr ""
